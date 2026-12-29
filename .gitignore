@@ -1,0 +1,9 @@
+private/
+__pycache__/
+*.pdf
+*.zip
+*.json
+.env*
+*.csv
+.DS_Store
+.ruff_cache/
